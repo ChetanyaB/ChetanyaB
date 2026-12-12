@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://chetanya-bhadravati.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-8DB32B?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/chetanya-bhadravati-8a3703292"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/chetanya-bhadravati"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:chetanyabhadravati@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
@@ -203,7 +203,7 @@ Through internships at Dassault Systèmes, Yardi, DRDO and Hitachi Vantara, I ha
 ---
 
 <p align="center">
-  <sub>Let's build something that ships. Reach me at <a href="mailto:chetanyabhadravati@gmail.com">chetanyabhadravati@gmail.com</a> or on <a href="https://www.linkedin.com/in/chetanya-bhadravati-8a3703292">LinkedIn</a>.</sub>
+  <sub>Let's build something that ships. Reach me at <a href="mailto:chetanyabhadravati@gmail.com">chetanyabhadravati@gmail.com</a> or on <a href="https://www.linkedin.com/in/chetanya-bhadravati">LinkedIn</a>.</sub>
 </p>
 
 <p align="center">
